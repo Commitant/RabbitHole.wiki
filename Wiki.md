@@ -1,5 +1,5 @@
 Welcome to the RabbitHole wiki.
 
-HowTo
+[HowTo](https://github.com/eflite/RabbitHole/wiki/HowTo)
 
 
