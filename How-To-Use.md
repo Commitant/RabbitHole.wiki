@@ -52,7 +52,7 @@ To save the changes to the current volume write something like this:
     save SuprSecretPa$$wrd_%#
 This will save all changes to the current archive. Whether you have added or deleted files from the volume, remember to save the changes, or they will be lost upon exiting the application. 
 
-### How to
+### Display how to use guide
     howto
 Opens this document in a web browser. 
 
